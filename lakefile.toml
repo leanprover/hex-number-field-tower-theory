@@ -9,27 +9,27 @@ leanOptions = [
 [[require]]
 name = "HexRowReduceTheory"
 git = "https://github.com/leanprover/hex-row-reduce-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexBerlekampZassenhausTheory"
 git = "https://github.com/leanprover/hex-berlekamp-zassenhaus-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexResultantTheory"
 git = "https://github.com/leanprover/hex-resultant-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexNumberFieldTheory"
 git = "https://github.com/leanprover/hex-number-field-theory.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "HexNumberFieldTower"
 git = "https://github.com/leanprover/hex-number-field-tower.git"
-rev = "v0.11.0"
+rev = "v0.12.0"
 
 [[require]]
 name = "batteries"
